@@ -332,4 +332,9 @@
 		(uuid "0f08101b-176c-4b88-bd5c-4de75a7f9f42")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/WAGO_2060-452/2060-452_998-404.wrl"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

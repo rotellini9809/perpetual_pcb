@@ -2837,6 +2837,17 @@
 			(uuid "d3706c09-2d53-45d9-8b6e-89c83e9c8103")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libs/LSM6DSO32TR/LSM6DSO32TR.stp"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -3417,6 +3428,17 @@
 			(uuid "d0630660-0304-45a5-bbc4-c98bf921580c")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libs/WAGO_2060-452/2060-452_998-404.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -4562,6 +4584,17 @@
 			(uuid "cdcf8159-91b5-402f-a0a8-7994350541ab")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libs/WAGO_2060-452/2060-452_998-404.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -8083,6 +8116,17 @@
 			(uuid "926b04d7-fe29-4680-b9f2-3ef9d9af7c74")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libs/WAGO_2060-452/2060-452_998-404.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Waveshare_RP2350_Tiny_AllPads:Waveshare_RP2350_Tiny_AllPads_36Pin"
 		(layer "F.Cu")
@@ -11615,6 +11659,17 @@
 			(uuid "16232674-ff21-42ef-bb43-a36748c59897")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libs/bmp581/QFN10_BMP581_BOS.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -15010,15 +15065,15 @@
 			(uuid "c39a0882-fa28-49ee-a315-2dca73802bde")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT30PW-M_1x02_P2.50mm_Horizontal.step"
+		(model "${KIPRJMOD}/libs/XT30PW-M/CONN-TH_XT30PW-M.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 8.5 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -17226,6 +17281,17 @@
 			(uuid "44ce35c2-db1b-44e4-8537-7e8ac9f6c542")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libs/3PEAK_TPW4054-VR/3PEAK_TPW4054-VR.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -18503,6 +18569,17 @@
 			(uuid "7a0b5043-1317-4e58-ac44-d9f39ee30307")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libs/WAGO_2060-452/2060-452_998-404.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")

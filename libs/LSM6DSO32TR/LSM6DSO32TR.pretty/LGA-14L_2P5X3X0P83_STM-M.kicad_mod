@@ -954,4 +954,9 @@
 		(uuid "cb70bc5f-88ff-499e-8254-a38dc893fa08")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/LSM6DSO32TR/LSM6DSO32TR.stp"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

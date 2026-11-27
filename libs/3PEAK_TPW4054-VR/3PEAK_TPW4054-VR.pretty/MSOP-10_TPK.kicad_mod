@@ -762,4 +762,9 @@
 		(uuid "543f2130-b0dc-4238-82bd-b1b2167cd122")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/3PEAK_TPW4054-VR/3PEAK_TPW4054-VR.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

@@ -340,4 +340,9 @@
 		(uuid "3b3f8cf0-96de-4b4a-947b-2aca0c3b4eb1")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/bmp581/QFN10_BMP581_BOS.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )
