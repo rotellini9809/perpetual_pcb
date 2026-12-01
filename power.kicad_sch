@@ -3540,6 +3540,12 @@
 		(uuid "54ca15a3-d0fb-413a-a18e-164739366008")
 	)
 	(junction
+		(at 139.7 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "61bd0d47-e67d-4e87-970d-b409d5fc0330")
+	)
+	(junction
 		(at 34.29 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3552,6 +3558,12 @@
 		(uuid "6e0b6cd3-b362-4daa-8c6e-0993f9b54a2b")
 	)
 	(junction
+		(at 149.86 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8ff0c76d-fe19-4d2c-b4fe-7a21c5cd079b")
+	)
+	(junction
 		(at 265.43 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3562,12 +3574,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9b18b260-4fc9-4e8f-b2f8-679beff26e52")
-	)
-	(junction
-		(at 139.7 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a1b9963f-0dfa-4b72-af8a-1b0173fb6a72")
 	)
 	(junction
 		(at 248.92 53.34)
@@ -3604,12 +3610,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dd9af35f-22f9-46ca-9718-25ffccdffca9")
-	)
-	(junction
-		(at 149.86 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e352bb71-8b0a-4514-b9e2-e8af80ea4354")
 	)
 	(junction
 		(at 237.49 53.34)
@@ -3680,6 +3680,16 @@
 			(type default)
 		)
 		(uuid "07617d29-b266-49db-99ed-2db9ed5d3d57")
+	)
+	(wire
+		(pts
+			(xy 139.7 55.88) (xy 139.7 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08ba87b3-7897-4b27-af5d-d0d47f58f9d6")
 	)
 	(wire
 		(pts
@@ -4320,6 +4330,16 @@
 			(type default)
 		)
 		(uuid "e837b73c-cddb-4722-93f5-a1762cd442d6")
+	)
+	(wire
+		(pts
+			(xy 149.86 55.88) (xy 149.86 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec0a836e-9035-4acb-bc37-745e1092cded")
 	)
 	(wire
 		(pts
@@ -5595,7 +5615,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 149.86 58.42 0)
+		(at 149.86 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5606,7 +5626,7 @@
 		(fields_autoplaced yes)
 		(uuid "3621ded5-efc7-4056-97f0-7d9fe7f81df3")
 		(property "Reference" "#PWR050"
-			(at 149.86 64.77 0)
+			(at 149.86 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5617,7 +5637,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 149.86 63.5 0)
+			(at 149.86 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5627,7 +5647,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 149.86 58.42 0)
+			(at 149.86 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5638,7 +5658,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 58.42 0)
+			(at 149.86 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5649,7 +5669,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 149.86 58.42 0)
+			(at 149.86 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6320,7 +6340,7 @@
 		(dnp no)
 		(uuid "57109412-6e6b-48f3-83bf-08d0a6c18897")
 		(property "Reference" "C10"
-			(at 243.84 56.134 0)
+			(at 248.92 47.244 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6329,8 +6349,8 @@
 				)
 			)
 		)
-		(property "Value" "22uF"
-			(at 243.84 58.674 0)
+		(property "Value" "22uF 16V"
+			(at 248.92 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8058,7 +8078,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 149.86 54.61 0)
+		(at 149.86 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8068,7 +8088,7 @@
 		(dnp no)
 		(uuid "861254bf-42fa-469d-bdd1-1047a1cbba96")
 		(property "Reference" "C6"
-			(at 143.764 54.61 90)
+			(at 143.764 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8077,8 +8097,8 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
-			(at 146.304 54.61 90)
+		(property "Value" "100nF 25V"
+			(at 146.304 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8088,7 +8108,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 150.8252 58.42 0)
+			(at 150.8252 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8099,7 +8119,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 54.61 0)
+			(at 149.86 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8110,7 +8130,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 149.86 54.61 0)
+			(at 149.86 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8121,7 +8141,7 @@
 			)
 		)
 		(property "PurchaseLink" "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603JRX7R9BB104_C91183.html"
-			(at 149.86 54.61 0)
+			(at 149.86 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8132,7 +8152,7 @@
 			)
 		)
 		(property "Price" "0.0034 "
-			(at 149.86 54.61 0)
+			(at 149.86 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8143,7 +8163,7 @@
 			)
 		)
 		(property "VENDOR" "lcsc"
-			(at 149.86 54.61 0)
+			(at 149.86 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8154,7 +8174,7 @@
 			)
 		)
 		(property "Notes" ""
-			(at 149.86 54.61 0)
+			(at 149.86 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8260,7 +8280,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 139.7 54.61 0)
+		(at 139.7 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8270,7 +8290,7 @@
 		(dnp no)
 		(uuid "873de426-0c14-4689-8f32-dadcde7642c2")
 		(property "Reference" "C5"
-			(at 133.604 54.61 90)
+			(at 133.604 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8279,8 +8299,8 @@
 				)
 			)
 		)
-		(property "Value" "10uf"
-			(at 136.144 54.61 90)
+		(property "Value" "10uF 25V"
+			(at 136.144 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8290,7 +8310,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 140.6652 58.42 0)
+			(at 140.6652 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8301,7 +8321,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 54.61 0)
+			(at 139.7 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8312,7 +8332,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 139.7 54.61 0)
+			(at 139.7 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8323,7 +8343,7 @@
 			)
 		)
 		(property "PurchaseLink" "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603JRX7R9BB104_C91183.html"
-			(at 139.7 54.61 0)
+			(at 139.7 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8334,7 +8354,7 @@
 			)
 		)
 		(property "Price" "0.0034 "
-			(at 139.7 54.61 0)
+			(at 139.7 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8345,7 +8365,7 @@
 			)
 		)
 		(property "VENDOR" "lcsc"
-			(at 139.7 54.61 0)
+			(at 139.7 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8356,7 +8376,7 @@
 			)
 		)
 		(property "Notes" ""
-			(at 139.7 54.61 0)
+			(at 139.7 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8634,7 +8654,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 139.7 58.42 0)
+		(at 139.7 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8645,7 +8665,7 @@
 		(fields_autoplaced yes)
 		(uuid "9453551b-9fe3-4287-a8db-5c633befe978")
 		(property "Reference" "#PWR049"
-			(at 139.7 64.77 0)
+			(at 139.7 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8656,7 +8676,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 139.7 63.5 0)
+			(at 139.7 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8666,7 +8686,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 58.42 0)
+			(at 139.7 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8677,7 +8697,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 58.42 0)
+			(at 139.7 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8688,7 +8708,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 139.7 58.42 0)
+			(at 139.7 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9311,7 +9331,7 @@
 		(dnp no)
 		(uuid "a26bbabb-5d2d-414a-bfee-4e56352d1f0b")
 		(property "Reference" "C9"
-			(at 232.41 56.134 0)
+			(at 237.49 47.244 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9320,8 +9340,8 @@
 				)
 			)
 		)
-		(property "Value" "22uF"
-			(at 232.41 58.674 0)
+		(property "Value" "22uF 16V"
+			(at 237.49 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10107,7 +10127,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470 uF"
+		(property "Value" "470uF 16V"
 			(at 104.902 43.688 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10609,7 +10629,7 @@
 		(dnp no)
 		(uuid "ca9a2469-39ac-4552-82f0-b6f6824963d7")
 		(property "Reference" "C11"
-			(at 255.27 59.944 0)
+			(at 260.35 47.244 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10618,8 +10638,8 @@
 				)
 			)
 		)
-		(property "Value" "75pF"
-			(at 255.27 62.484 0)
+		(property "Value" "75pF C0G"
+			(at 260.35 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
